@@ -1,11 +1,12 @@
 {
   "lockfileVersion": 1,
+  "configVersion": 0,
   "workspaces": {
     "": {
       "name": "stockbot",
       "dependencies": {
         "@prisma/client": "^6.5.0",
-        "@sapphire/framework": "^5.3.2",
+        "@sapphire/framework": "^6.0.0",
         "axios": "^1.8.3",
         "discord.js": "^14.18.0",
       },
@@ -20,7 +21,7 @@
     },
   },
   "packages": {
-    "@discordjs/builders": ["@discordjs/builders@1.10.1", "", { "dependencies": { "@discordjs/formatters": "^0.6.0", "@discordjs/util": "^1.1.1", "@sapphire/shapeshift": "^4.0.0", "discord-api-types": "^0.37.119", "fast-deep-equal": "^3.1.3", "ts-mixer": "^6.0.4", "tslib": "^2.6.3" } }, "sha512-OWo1fY4ztL1/M/DUyRPShB4d/EzVfuUvPTRRHRIt/YxBrUYSz0a+JicD5F5zHFoNs2oTuWavxCOVFV1UljHTng=="],
+    "@discordjs/builders": ["@discordjs/builders@1.15.0", "", { "dependencies": { "@discordjs/formatters": "^0.6.2", "@discordjs/util": "^1.2.0", "@sapphire/shapeshift": "^4.0.0", "discord-api-types": "^0.38.50", "fast-deep-equal": "^3.1.3", "ts-mixer": "^6.0.4", "tslib": "^2.6.3" } }, "sha512-AifaDWTw6WUDhKBn8E6mwwoyjDAcfsYq+ZE0nKSu1dMH1NLR22D3hGkNx+ctEv8NqHEHdAZnP5REteHDmn1lkA=="],
 
     "@discordjs/collection": ["@discordjs/collection@1.5.3", "", {}, "sha512-SVb428OMd3WO1paV3rm6tSjM4wC+Kecaa1EUGX7vc6/fddvw/6lg90z4QtCqm21zvVe92vMMDt9+DkIvjXImQQ=="],
 
@@ -98,29 +99,29 @@
 
     "@sapphire/async-queue": ["@sapphire/async-queue@1.5.5", "", {}, "sha512-cvGzxbba6sav2zZkH8GPf2oGk9yYoD5qrNWdu9fRehifgnFZJMV+nuy2nON2roRO4yQQ+v7MK/Pktl/HgfsUXg=="],
 
-    "@sapphire/discord-utilities": ["@sapphire/discord-utilities@3.4.4", "", { "dependencies": { "discord-api-types": "^0.37.114" } }, "sha512-P7bCL5U2s+U5oy9OFpC4lr4Y0bGoNrSCPu2bgxP9AaqK90hcwpoLWWKouvGgaY9tCbUZmaf8E98/SlZZoakhAQ=="],
+    "@sapphire/discord-utilities": ["@sapphire/discord-utilities@5.0.0", "", { "dependencies": { "discord-api-types": "^0.38.59" } }, "sha512-9W+Mx0oKs+yuDC5Y/Fm9zXsnbGzIHed/QPRUHo5MziarxFJUZ6ZRopiFKy3s6dfdspYweISJs3R7efmmoV3flw=="],
 
-    "@sapphire/discord.js-utilities": ["@sapphire/discord.js-utilities@7.3.2", "", { "dependencies": { "@sapphire/discord-utilities": "^3.4.4", "@sapphire/duration": "^1.1.4", "@sapphire/utilities": "^3.18.1", "tslib": "^2.8.1" } }, "sha512-eEs6SjZghc7SlSRfirXzfJNy7sT9VxBtX32Zz33u8sxVq2X2/W6++klmDuIi6LSLrcsAlo9xWxcR+lL0pdaIEQ=="],
+    "@sapphire/discord.js-utilities": ["@sapphire/discord.js-utilities@8.0.0", "", { "dependencies": { "@sapphire/discord-utilities": "^5.0.0", "@sapphire/duration": "^2.0.0", "@sapphire/utilities": "^4.0.0" }, "peerDependencies": { "discord.js": "*" } }, "sha512-1d7eiMqC2iQKDSOnsLHuDr3uqB3x3CUTGhCZtvIWDJgdP6Mesd+Ado1nQ5/FMpuFWsumP7Lojy246tA94PFSlg=="],
 
-    "@sapphire/duration": ["@sapphire/duration@1.1.4", "", {}, "sha512-hxtuE8HvmWcRok2A10lJ+ic8qY0oYGTTn44XmESUYJYYSVJWmqlCH1LnNYi6Ul+LRjxNUfFQEL/TJS0GJ+8kew=="],
+    "@sapphire/duration": ["@sapphire/duration@2.0.0", "", {}, "sha512-nkksFA1WSzdNcNoh05JCtwPcGbtU0lTZZGdbNgoEhX9xTC3svBEJJN881T+wFmB3RpnOONEcxp/6pv7el7dZyw=="],
 
-    "@sapphire/framework": ["@sapphire/framework@5.3.2", "", { "dependencies": { "@discordjs/builders": "^1.10.0", "@sapphire/discord-utilities": "^3.4.4", "@sapphire/discord.js-utilities": "^7.3.2", "@sapphire/lexure": "^1.1.10", "@sapphire/pieces": "^4.3.1", "@sapphire/ratelimits": "^2.4.11", "@sapphire/result": "^2.7.2", "@sapphire/stopwatch": "^1.5.4", "@sapphire/utilities": "^3.18.1" } }, "sha512-1DU8Lm57mnbcRgchd9ucbpWA5Yfy7TFOaA+m7zdlKlKUa2NzDUJW1XiTnChfcZUI1SDA0uaikh6u7gaN0zRX5Q=="],
+    "@sapphire/framework": ["@sapphire/framework@6.0.0", "", { "dependencies": { "@discordjs/builders": "^1.15.0", "@sapphire/discord-utilities": "^5.0.0", "@sapphire/discord.js-utilities": "^8.0.0", "@sapphire/lexure": "^2.0.0", "@sapphire/pieces": "^5.0.1", "@sapphire/ratelimits": "^3.0.0", "@sapphire/result": "^3.1.0", "@sapphire/stopwatch": "^2.0.0", "@sapphire/utilities": "^4.0.0" } }, "sha512-2i+QE6EuGJnpSDlCd1hTTWpnfdtlmmaF5oBo8uTfVv3N5OGWaCT9UPjRZ8Po7TD9xpWj5VfJFBS3zI6bU+UPvQ=="],
 
-    "@sapphire/lexure": ["@sapphire/lexure@1.1.10", "", { "dependencies": { "@sapphire/result": "^2.7.2" } }, "sha512-odE4FD0SkCxkwEOhzAOqEnCJ/oJlPUuyFEw2KJacIuGiwY86WRTPIHLg1rt6XmfSYLxGXiqRf74req43+wRV9g=="],
+    "@sapphire/lexure": ["@sapphire/lexure@2.0.0", "", { "dependencies": { "@sapphire/result": "^3.0.0" } }, "sha512-vd+WR+lg68EwmJaNvx7GB2rUomtrz3NeX3GvI4ruuvWy8ASG53mdCw1YfQse94hzCY10nSMl/uS3Ml2fCLNVOw=="],
 
-    "@sapphire/pieces": ["@sapphire/pieces@4.3.1", "", { "dependencies": { "@discordjs/collection": "^1.5.3", "@sapphire/utilities": "^3.16.2", "tslib": "^2.6.3" } }, "sha512-t42o6i8gPQ3QISIsMl463hj057yfyHsaSrs4FssdiGLmnvL9cuLGLTsjGEPn904wHUhPzS8W5aAPr788RK2/jQ=="],
+    "@sapphire/pieces": ["@sapphire/pieces@5.0.2", "", { "dependencies": { "@discordjs/collection": "^2.1.1", "@sapphire/utilities": "^4.0.0" } }, "sha512-p1VjNB4FsYDirrJGh/MGnMfG4Qp8zJ9aGYA/e5W0KW+QvAzfKPr71AeZZ0h//UJ/Idq+drKMpVX0MLWo8mnmnQ=="],
 
-    "@sapphire/ratelimits": ["@sapphire/ratelimits@2.4.11", "", {}, "sha512-O6FNA/P0wxU4Ve9gxL948CoZw7+sSpujyUR2CLyLLCNuNvuFGFxPCJVl5crFVLXMIyBIrc2qk+/H9bsqsyQK1Q=="],
+    "@sapphire/ratelimits": ["@sapphire/ratelimits@3.0.0", "", {}, "sha512-tzActQnGDxLLYsIatY3uMi6juh+h9arc0IAwdpSP3Jth04vJ38YudI2g73fD8CLGFxz1c7KDpyhpDpXFV1IWyA=="],
 
-    "@sapphire/result": ["@sapphire/result@2.7.2", "", {}, "sha512-DJbCGmvi8UZAu/hh85auQL8bODFlpcS3cWjRJZ5/cXTLekmGvs/CrRxrIzwbA6+poyYojo5rK4qu8trmjfneog=="],
+    "@sapphire/result": ["@sapphire/result@3.1.0", "", {}, "sha512-IhuneH6pgkoueW9VmwS/ro5o2u0YynryQ4wSeFFDhGuBjXf/B+UKbLQjH5zTQ/hluynPqfcBI2KeTsCtrUd9WQ=="],
 
     "@sapphire/shapeshift": ["@sapphire/shapeshift@4.0.0", "", { "dependencies": { "fast-deep-equal": "^3.1.3", "lodash": "^4.17.21" } }, "sha512-d9dUmWVA7MMiKobL3VpLF8P2aeanRTu6ypG2OIaEv/ZHH/SUQ2iHOVyi5wAPjQ+HmnMuL0whK9ez8I/raWbtIg=="],
 
     "@sapphire/snowflake": ["@sapphire/snowflake@3.5.3", "", {}, "sha512-jjmJywLAFoWeBi1W7994zZyiNWPIiqRRNAmSERxyg93xRGzNYvGjlZ0gR6x0F4gPRi2+0O6S71kOZYyr3cxaIQ=="],
 
-    "@sapphire/stopwatch": ["@sapphire/stopwatch@1.5.4", "", { "dependencies": { "tslib": "^2.8.1" } }, "sha512-IVI48D2yAz411bSttXyTkBH0p2vhrXoqWLn5loDDSAAEUGkM1r5KNCX2027ifQ8svdoMkUfIGjFueR+satLeWw=="],
+    "@sapphire/stopwatch": ["@sapphire/stopwatch@2.0.0", "", {}, "sha512-G2HoCni1jSgCieyzfGbo/ExgzJGZ/mw5M40PzRaHah/r9J65oMJ1D6mpoTAPalcqXvJ1Kj5b0Q3gJFyrl54+MA=="],
 
-    "@sapphire/utilities": ["@sapphire/utilities@3.18.2", "", {}, "sha512-QGLdC9+pT74Zd7aaObqn0EUfq40c4dyTL65pFnkM6WO1QYN7Yg/s4CdH+CXmx0Zcu6wcfCWILSftXPMosJHP5A=="],
+    "@sapphire/utilities": ["@sapphire/utilities@4.0.0", "", {}, "sha512-GBM5Caqiw7amBxwbeuXc6asBAZkiRPexXxjN9zX6jD8glpGTvq5zjnDOzeTsNAWhsRpZOc+KeFoWURbImS2Yww=="],
 
     "@types/bun": ["@types/bun@1.2.5", "", { "dependencies": { "bun-types": "1.2.5" } }, "sha512-w2OZTzrZTVtbnJew1pdFmgV99H0/L+Pvw+z1P67HaR18MHOzYnTYOi6qzErhK8HyT+DB782ADVPPE92Xu2/Opg=="],
 
@@ -216,8 +217,20 @@
 
     "ws": ["ws@8.18.1", "", { "peerDependencies": { "bufferutil": "^4.0.1", "utf-8-validate": ">=5.0.2" }, "optionalPeers": ["bufferutil", "utf-8-validate"] }, "sha512-RKW2aJZMXeMxVpnZ6bck+RswznaxmzdULiBr6KY7XkTnW8uvt0iT9H5DkHUChXrc+uurzwa0rVI16n/Xzjdz1w=="],
 
+    "@discordjs/builders/@discordjs/formatters": ["@discordjs/formatters@0.6.2", "", { "dependencies": { "discord-api-types": "^0.38.33" } }, "sha512-y4UPwWhH6vChKRkGdMB4odasUbHOUwy7KL+OVwF86PvT6QVOwElx+TiI1/6kcmcEe+g5YRXJFiXSXUdabqZOvQ=="],
+
+    "@discordjs/builders/@discordjs/util": ["@discordjs/util@1.2.0", "", { "dependencies": { "discord-api-types": "^0.38.33" } }, "sha512-3LKP7F2+atl9vJFhaBjn4nOaSWahZ/yWjOvA4e5pnXkt2qyXRCHLxoBQy81GFtLGCq7K9lPm9R517M1U+/90Qg=="],
+
+    "@discordjs/builders/discord-api-types": ["discord-api-types@0.38.62", "", {}, "sha512-HaBNBR5/IexJZg4Cvehcvf4jJ1d/0eXkPz0B+qeDTDcgG8t3UAqzRq2Ve9FaJbSbGPHliAAYMEwakSOB0fM79Q=="],
+
     "@discordjs/rest/@discordjs/collection": ["@discordjs/collection@2.1.1", "", {}, "sha512-LiSusze9Tc7qF03sLCujF5iZp7K+vRNEDBZ86FT9aQAv3vxMLihUvKvpsCWiQ2DJq1tVckopKm1rxomgNUc9hg=="],
 
     "@discordjs/ws/@discordjs/collection": ["@discordjs/collection@2.1.1", "", {}, "sha512-LiSusze9Tc7qF03sLCujF5iZp7K+vRNEDBZ86FT9aQAv3vxMLihUvKvpsCWiQ2DJq1tVckopKm1rxomgNUc9hg=="],
+
+    "@sapphire/discord-utilities/discord-api-types": ["discord-api-types@0.38.62", "", {}, "sha512-HaBNBR5/IexJZg4Cvehcvf4jJ1d/0eXkPz0B+qeDTDcgG8t3UAqzRq2Ve9FaJbSbGPHliAAYMEwakSOB0fM79Q=="],
+
+    "@sapphire/pieces/@discordjs/collection": ["@discordjs/collection@2.1.1", "", {}, "sha512-LiSusze9Tc7qF03sLCujF5iZp7K+vRNEDBZ86FT9aQAv3vxMLihUvKvpsCWiQ2DJq1tVckopKm1rxomgNUc9hg=="],
+
+    "discord.js/@discordjs/builders": ["@discordjs/builders@1.10.1", "", { "dependencies": { "@discordjs/formatters": "^0.6.0", "@discordjs/util": "^1.1.1", "@sapphire/shapeshift": "^4.0.0", "discord-api-types": "^0.37.119", "fast-deep-equal": "^3.1.3", "ts-mixer": "^6.0.4", "tslib": "^2.6.3" } }, "sha512-OWo1fY4ztL1/M/DUyRPShB4d/EzVfuUvPTRRHRIt/YxBrUYSz0a+JicD5F5zHFoNs2oTuWavxCOVFV1UljHTng=="],
   }
 }
